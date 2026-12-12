@@ -1,0 +1,12 @@
+- title: Beyond Cataclysm's End
+  section: fyp
+  period: Final Year Project
+  engine: Unity
+  role: Solo developer
+  folder: BCE
+  images: [1.jpg, 2.jpg]
+  desc: Solo project built in Unity over 21 weeks.
+  points:
+    - About 98% of the code written from scratch
+    - Character models made in VRoid, weapon models in Blender
+    - Some asset store assets used with minor changes
