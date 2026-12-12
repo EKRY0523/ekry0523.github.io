@@ -67,6 +67,13 @@ nav {
   color: var(--text);
 }
 
+h2 {
+  max-width: 95%;
+  background: var(--card);
+  color: var(--accent);
+  border-radius: var(--radius);
+}
+
 /* Header */
 header {
   padding: 3rem 2rem 1rem;
