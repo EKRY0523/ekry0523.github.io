@@ -42,9 +42,11 @@ img {
 /*Navigation*/
 nav {
   max-width: 95%;
+  display: flex;
+  margin: 0 auto;
   justify-content: center;
   gap: 1rem;
-  /* padding: 0.5rem 0; */
+  padding: 0.5rem 0;
   background: var(--mainbox);
 }
 
@@ -69,6 +71,7 @@ nav {
 
 h2 {
   justify-content: center;
+  margin: 0 auto;
   max-width: 95%;
   margin-top: 2rem;
   margin-bottom: 1rem;
