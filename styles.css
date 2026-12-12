@@ -41,7 +41,7 @@ img {
 
 /*Navigation*/
 nav {
-  display: flex;
+  max-width: 95%;
   justify-content: center;
   gap: 1rem;
   padding: 0.5rem 0;
@@ -68,7 +68,10 @@ nav {
 }
 
 h2 {
+  justify-content: center;
   max-width: 95%;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
   background: var(--card);
   color: var(--accent);
   border-radius: var(--radius);
