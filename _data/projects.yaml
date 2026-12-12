@@ -2,7 +2,7 @@
   section: fyp
   period: Final Year Project
   engine: Unity
-  role: Solo developer
+  # role: Solo developer
   folder: BCE
   images: [1.jpg, 2.jpg]
   desc: Solo project built in Unity over 21 weeks.
