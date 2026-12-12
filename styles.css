@@ -7,6 +7,10 @@
   --accent: #ff5e00;
   --radius: 12px;
   --mainbox: #2f2f32;
+
+  --navdefault: #1a1a20;
+  --navhover: #ff5e00;
+  --navselected: #ff5e00;
 }
 
 /* Base */
@@ -23,6 +27,7 @@ body {
 }
 .container {
  background: var(--mainbox);
+ max-width: 95%;
   margin: 0 auto;
 }
 a {
@@ -50,6 +55,16 @@ nav-link {
   padding: 0.5rem 1rem;
   border-radius: var(--radius);
   transition: background 0.2s ease;
+}
+
+nav-link:hover {
+  background: var(--accent);
+  color: var(--text);
+}
+
+nav-link.active {
+  background: var(--navselected);
+  color: var(--text);
 }
 
 /* Header */
