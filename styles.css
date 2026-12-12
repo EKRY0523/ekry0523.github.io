@@ -48,7 +48,7 @@ nav {
   background: var(--mainbox);
 }
 
-nav-link {
+.nav-link {
   color: var(--text);
   text-decoration: none;
   font-weight: bold;
@@ -57,12 +57,12 @@ nav-link {
   transition: background 0.2s ease;
 }
 
-nav-link:hover {
+.nav-link:hover {
   background: var(--accent);
   color: var(--text);
 }
 
-nav-link.active {
+.nav-link.active {
   background: var(--navselected);
   color: var(--text);
 }
