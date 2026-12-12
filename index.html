@@ -3,26 +3,91 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<Head>
+<ead>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shen Portfolio REDONE</title>
     <link rel="stylesheet" href="styles.css">
-</Head>
+</head>
+
+<nav>
+  <a href="#personal">Personal</a>
+  <a href="#fyp">Final Year</a>
+  <a href="#Uni">University</a>
+</nav>
 
 <body>
     <header>
         <h1>Shen's Portfolio</h1>
     </header>
 
-  <section class="projects">
-    {% for p in site.data.projects %}
-      <div class="card">
+
+
+<h2 id="personal">Personal Projects</h2>
+<section class="projects">
+  {% assign list = site.data.projects | where: "section", "personal" %}
+  {% for p in list %}
+    <div class="card">
+      {% if p.images %}
         <img class="thumb" src="/Images/{{ p.folder }}/{{ p.images[0] }}" alt="{{ p.title }}">
-        <h3 class="card-title">{{ p.title }}</h3>
-        <p class="card-desc">{{ p.desc }}</p>
-      </div>
-    {% endfor %}
-  </section>
+      {% endif %}
+      <h3 class="card-title">{{ p.title }}</h3>
+      <p class="card-meta">{{ p.period }} · {{ p.engine }} · {{ p.role }}</p>
+      <p class="card-desc">{{ p.desc }}</p>
+      {% if p.images.size > 1 %}
+        <div class="gallery">
+          {% for img in p.images offset: 1 %}
+            <img src="/Images/{{ p.folder }}/{{ img }}" alt="{{ p.title }}">
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  {% endfor %}
+</section>
+
+<h2 id="fyp">Final Year Project</h2>
+<section class="projects">
+  {% assign list = site.data.projects | where: "section", "fyp" %}
+  {% for p in list %}
+    <div class="card">
+      {% if p.images %}
+        <img class="thumb" src="/Images/{{ p.folder }}/{{ p.images[0] }}" alt="{{ p.title }}">
+      {% endif %}
+      <h3 class="card-title">{{ p.title }}</h3>
+      <p class="card-meta">{{ p.period }} · {{ p.engine }} · {{ p.role }}</p>
+      <p class="card-desc">{{ p.desc }}</p>
+      {% if p.images.size > 1 %}
+        <div class="gallery">
+          {% for img in p.images offset: 1 %}
+            <img src="/Images/{{ p.folder }}/{{ img }}" alt="{{ p.title }}">
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  {% endfor %}
+</section>
+
+<h2 id="Uni">University Projects</h2>
+<section class="projects">
+  {% assign list = site.data.projects | where: "section", "Uni" %}
+  {% for p in list %}
+    <div class="card">
+      {% if p.images %}
+        <img class="thumb" src="/Images/{{ p.folder }}/{{ p.images[0] }}" alt="{{ p.title }}">
+      {% endif %}
+      <h3 class="card-title">{{ p.title }}</h3>
+      <p class="card-meta">{{ p.period }} · {{ p.engine }} · {{ p.role }}</p>
+      <p class="card-desc">{{ p.desc }}</p>
+      {% if p.images.size > 1 %}
+        <div class="gallery">
+          {% for img in p.images offset: 1 %}
+            <img src="/Images/{{ p.folder }}/{{ img }}" alt="{{ p.title }}">
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  {% endfor %}
+</section>
+
 </body>
 </html>
