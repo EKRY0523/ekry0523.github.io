@@ -22,7 +22,7 @@ body {
   line-height: 1.5;
 }
 .container {
- color: var(--mainbox);
+ background: var(--mainbox);
   margin: 0 auto;
 }
 a {
@@ -41,6 +41,15 @@ nav {
   gap: 1rem;
   padding: 0.5rem 0;
   background: var(--mainbox);
+}
+
+nav-link {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  transition: background 0.2s ease;
 }
 
 /* Header */
