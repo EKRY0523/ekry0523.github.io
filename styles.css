@@ -1,0 +1,131 @@
+/* Theme variables */
+:root {
+  --bg: #0f0f12;
+  --card: #1a1a20;
+  --text: #ececf1;
+  --muted: #9a9aa8;
+  --accent: #c084fc;
+  --radius: 12px;
+}
+
+/* Base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+a {
+  color: var(--accent);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Header */
+header {
+  padding: 3rem 2rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+/*Sectioning */
+h2 {
+  max-width: 1200px;
+  margin: 2rem auto 0;
+  padding: 0 2rem;
+  color: var(--accent);
+}
+
+/*proj grid */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem 2rem 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/*proj cards */
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.card-title {
+  margin: 1rem 1rem 0.25rem;
+  font-size: 1.15rem;
+}
+
+.card-meta {
+  margin: 0 1rem 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.card-desc {
+  margin: 0 1rem 0.75rem;
+}
+
+.card ul {
+  margin: 0 1rem 1rem;
+  padding-left: 1.2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/*gallery*/
+.gallery {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 0 1rem 1rem;
+}
+
+.gallery img {
+  flex: 0 0 auto;
+  height: 100px;
+  width: auto;
+  border-radius: 6px;
+  scroll-snap-align: start;
+}
+
+/*mobile view */
+@media (max-width: 600px) {
+  header,
+  .projects {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .projects {
+    grid-template-columns: 1fr;
+  }
+}
