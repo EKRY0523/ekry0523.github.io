@@ -31,6 +31,12 @@
             happiness to people using them, greetings, I'm Shen.
         </p>
     </div>
+    <div>
+        <h3>Skill set category</h3>
+        <span class="skillset.strong"> strong </span>
+        <span class="skillset.meh"> good understanding </span>
+        <span class="skillset.weak"> needs work </span>
+    </div>
     {% assign groups = site.data.skillset | group_by: "category" %}
     {% for g in groups %}
     <h3>{{ g.name }}</h3>
