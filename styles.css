@@ -21,9 +21,10 @@
   gap: 0.5rem; 
 }
 .skillset { 
+  font-weight: bold;
   display: inline-block; 
-  padding: 0.25rem 0.75rem; 
-  border-radius: 999px; 
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
 }
 
 .skillset.strong {
@@ -48,6 +49,110 @@
   background: var(--mainbox);
   border-radius: var(--radius);
 }
+
+.summary {
+  font-style:italic;
+}
+
+.intro-top {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.avatar {
+  flex: 0 0 auto;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--accent);
+}
+
+.intro-name {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.intro-text .summary {
+  max-width: 65ch;
+  margin: 0 0 1rem;
+}
+
+.intro-links {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn {
+  padding: 0.5rem 1.25rem;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--accent);
+}
+
+.btn:hover {
+  filter: brightness(1.15);
+}
+
+.self-intro hr {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.skills-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.skills-header h3 {
+  margin: 0;
+}
+
+.skill-legend {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.skillset.legend {
+  font-size: 0.75rem;
+  padding: 0.15rem 0.6rem;
+}
+
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.skill-group {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+
+.skill-group h4 {
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 
 /* Base */
 * {
@@ -114,12 +219,13 @@ nav {
 /* Header */
 header {
   padding: 3rem 2rem 1rem;
-  max-width: 1200px;
+  max-width: 95%;
   margin: 0 auto;
 }
 
 header h1 {
   margin: 0;
+  text-align: left;
   font-size: clamp(2rem, 5vw, 3.5rem);
 }
 
@@ -134,6 +240,13 @@ h2 {
   border-radius: var(--radius);
 }
 
+hr {
+  border: none;
+  height: 4px;
+  background: var(--accent);
+  border-radius: 2px;
+  margin: 1.5rem 0;
+}
 /*proj grid */
 .projects {
   display: grid;
@@ -432,5 +545,14 @@ h2 {
     font-size: 1rem;
     padding: 0.4rem 0.6rem;
     max-width: none;
+  }
+
+  .intro-top {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro-links {
+    justify-content: center;
   }
 }
