@@ -22,21 +22,9 @@
 </nav>
 <div class="container">
 
-    <h2 id="personal">Personal Projects</h2>
-    <section class="projects">
-    {% assign list = site.data.projects | where: "section", "personal" %}
-    {% for p in list %}
-        {% include project-card.html %}
-    {% endfor %}
-    </section>
     
-    <h2 id="Uni">University Projects</h2>
-    <section class="projects">
-    {% assign list = site.data.projects | where: "section", "Uni" %}
-    {% for p in list %}
-        {% include project-card.html %}
-    {% endfor %}
-    </section>
+    
+    
 
     
 </div>
