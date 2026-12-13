@@ -54,6 +54,7 @@ nav {
 }
 
 .nav-link {
+  max-width: 30%;
   font-size: 1.5rem;
   color: var(--text);
   text-decoration: none;
@@ -273,10 +274,54 @@ h2 {
   display: none;
 }
 
+.devlog-timeline {
+  max-width: 90%;
+  margin: 0 auto;
+  padding-bottom: 2rem;
+}
+
 .devlog-day {
+  --dot-y: 3.125rem;
+  display: flow-root;
+  position: relative;
   max-width: 900px;
   margin: 0 auto;
-  padding: 0 2rem 2rem;
+  padding: 0 2rem 2rem 3rem;
+}
+
+.devlog-day::before {
+  content: "";
+  position: absolute;
+  left: 0.9rem;
+  top: var(--dot-y);
+  bottom: calc(-1 * var(--dot-y));
+  width: 4px;
+  background: var(--muted);
+  border-radius: 2px;
+}
+
+.devlog-day:last-child::before {
+  display: none;
+}
+
+.devlog-day::after {
+  content: "";
+  position: absolute;
+  left: 0.25rem;
+  top: var(--dot-y);
+  transform: translateY(-50%);
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: var(--mainbox);
+  border: 4px solid var(--muted);
+  box-sizing: border-box;
+}
+
+.devlog-day:first-child::after {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 5px rgba(255, 94, 0, 0.3);
 }
 
 .devlog-entry {

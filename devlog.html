@@ -21,16 +21,19 @@
   <a href="/#Uni" class=nav-link>University</a>
   <a href="/devlog" class=nav-link>Dev Log</a>
 </nav>
+
 <div class="container">
 {% assign days = site.data.devlog | group_by: "date" %}
-{% for day in days %}
-  <section class="devlog-day">
-    <h2>{{ day.name | date: "%-d %B %Y" }}</h2>
-    {% for e in day.items %}
-      {% include dev-log-entry.html %}
-    {% endfor %}
-  </section>
-{% endfor %}
+  <div class="devlog-timeline">
+  {% for day in days %}
+    <section class="devlog-day">
+      <h2>{{ day.name | date: "%-d %B %Y" }}</h2>
+      {% for e in day.items %}
+        {% include dev-log-entry.html %}
+      {% endfor %}
+    </section>
+  {% endfor %}
+  </div>
 </div>
 
 {% include lightbox.html %}

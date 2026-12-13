@@ -2,7 +2,7 @@
 - title: Beyond Cataclysm's End
   section: Uni
   period: Final Year Project
-  engine: Unity
+  engine: Unity C#, blender, VRoid, Adobe Illustrator
   role: Solo developer
   folder: BCE
   images: [1.jpg, 2.jpg]
@@ -13,6 +13,7 @@
       url: https://www.youtube.com/watch?v=mzrsCsF8VOI
   desc: Solo project built in Unity over 21 weeks.
   points:
+    - Did it to learn ALL aspects of Game Development
     - Character models made in VRoid, weapon models in Blender
     - Some asset store assets used with minor changes
 
@@ -20,8 +21,8 @@
 - title: That Time I Reincarnated Into A World Where There Is A Legendary Nut And I Was Tasked To Find It
   section: Uni
   period: Year 3 Trimester 1
-  engine: Unity
-  role: Leader
+  engine: Unity C#
+  role: Leader, programmer, modeller
   folder: Nut
   images: [1.jpg]
   videos:
@@ -35,22 +36,24 @@
 - title: Culinary Pact
   section: Uni
   period: Year 2 Trimester 3
-  engine: Unity
+  engine: Unity C#
   role: Sole programmer
   folder: CulinaryPact
   images: [1.jpg, 2.jpg]
   videos:
     - url: https://www.youtube.com/watch?v=aZMr27-JH9k
   points:
-    - Did most if not all of the programming
+    - Did all of the programming in a team of 12 designers and 1 programmer (ME)
     - UI layout
+    - Scene dressing and lighting
+    - animation setup
     - Fixed errors related to model import
 
 - title: Boato Tensei
   section: Uni
   period: Year 2 Trimester 2
   engine: C++ (Graphics)
-  role: Leader
+  role: Leader, Programmer
   folder: BoatoTensei
   images: [1.jpg]
   videos:
@@ -63,8 +66,8 @@
 - title: John Da Fish
   section: Uni
   period: Year 2 Trimester 1
-  engine: Unity
-  role: Leader
+  engine: Unity C#
+  role: Leader, Programmer
   folder: JohnDaFish
   images: [1.jpg]
   videos:
@@ -76,8 +79,8 @@
 - title: Stretch Fighter
   section: Uni
   period: Year 1 Trimester 2
-  engine: Unity
-  role: Leader
+  engine: Unity C#
+  role: Leader, Programmer
   folder: StretchFighter
   images: [1.jpg]
   videos:
@@ -92,8 +95,7 @@
 - title: Art Assignments
   section: Uni
   period: University
-  engine: Digital art
-  role: Artist
+  engine: Adobe Photoshop, Adobe Illustrator, Clip Studio Paint, Blender, 3DS Max, Krita
   folder: ArtAssignments
   images: [1.jpg, 2.jpg, 3.png, 4.jpg]
   
@@ -101,7 +103,7 @@
   section: personal
   period: In progress
   engine: Unity, Vroid, Blender, Bandlab
-  role: Solo
+  role: Sole Developer
   folder: ParadiseSeekers
   images: [1.jpg, 2.jpg, 3.jpg, 4.jpg]
   desc: A passion project of mine, a story-focused ARPG focusing on the journey of 7 heroes.
@@ -114,13 +116,31 @@
 - title: Project Cogito
   section: personal
   period: In progress
-  engine: Unity
-  role: Sole Developer
+  engine: Unity, C#
+  role: Programmer
   desc: A Visual Novel game made with another artist friend.
   points:
     - Created the VN framework and story flow.
     - Implemented graph view as a tool for dialogue set up and story flow using Unity's graph toolkit.
     - Used Scriptableobjects to make the dialogue system data-driven, allowing for easy addition of new dialogue without new code.
+
+- title: This website
+  section: personal
+  period: In progress (indefinitely if I keep updating it)
+  engine: Vs code, using html, css and JS
+  role: Sole Developer
+  desc: A portfolio website to showcase projects.
+  points:
+    - Created to refresh self on html, css and JS works while update portfolio.
+
+- title: placeholder Online Selling store app
+  section: personal
+  period: In progress
+  engine: PHP, Laravel, typescript, SQL
+  role: Sole Developer
+  desc: A portfolio project to test out and showcase my backend and frontend skills, as well as database management.
+  points:
+    - Creating it to refresh self on PHP and as to learn some Laravel framework skills, as well as database management and typescript.
 
 
 
