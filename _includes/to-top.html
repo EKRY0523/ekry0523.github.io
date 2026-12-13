@@ -1,0 +1,13 @@
+<button class="to-top" aria-label="Back to top">&#8593;</button>
+
+<script>
+  const toTop = document.querySelector('.to-top');
+
+  window.addEventListener('scroll', () => {
+    toTop.classList.toggle('show', window.scrollY > 400);
+  });
+
+  toTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
