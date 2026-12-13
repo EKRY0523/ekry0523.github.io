@@ -1,0 +1,17 @@
+{% assign g = include.item %}
+{% assign skip = include.skip | default: 0 %}
+{% if g.images.size > skip or g.videos or g.youtube %}
+  <div class="gallery">
+    {% if g.youtube %}
+      {% include gallery-video.html url=g.youtube %}
+    {% endif %}
+    {% for v in g.videos %}
+      {% include gallery-video.html url=v.url title=v.title %}
+    {% endfor %}
+    {% for img in g.images offset: skip %}
+      <a class="lightbox-trigger" href="/Images/{{ g.folder }}/{{ img }}">
+        <img src="/Images/{{ g.folder }}/{{ img }}" alt="{{ g.title }} screenshot" loading="lazy">
+      </a>
+    {% endfor %}
+  </div>
+{% endif %}

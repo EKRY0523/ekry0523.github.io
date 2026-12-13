@@ -100,15 +100,16 @@
 - title: Paradise Seekers
   section: personal
   period: In progress
-  engine: Unity, Vroid, Blender
+  engine: Unity, Vroid, Blender, Bandlab
   role: Solo
   folder: ParadiseSeekers
   images: [1.jpg, 2.jpg, 3.jpg, 4.jpg]
-  desc: A story-focused ARPG focusing on the journey of a group of heroes.
+  desc: A passion project of mine, astory-focused ARPG focusing on the journey of 7 heroes.
   points:
     - Worldbuilding and lore done by self
     - Characters were designed by me and made in VRoid studio, with some minor edits in Blender
-   
+    - Designed the combat system.
+    - Self programmed everything with some ai assistance to speed up tasks. 
 
 - title: Project Cogito
   section: personal

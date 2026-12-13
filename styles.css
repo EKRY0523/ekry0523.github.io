@@ -180,14 +180,13 @@ h2 {
 }
 
 
-/* Video thumbnails in the gallery */
 .video-thumb {
-  position: relative;   /* lets the play icon sit on top of the thumbnail */
+  position: relative;
 }
 
 .video-thumb img {
-  width: calc(100px * 16 / 9);   /* 16:9 at the gallery's 100px height */
-  object-fit: cover;             /* crops YouTube's black bars */
+  width: calc(100px * 16 / 9);
+  object-fit: cover;
 }
 
 .play-icon {
@@ -202,7 +201,7 @@ h2 {
   pointer-events: none;
 }
 
-.play-icon::after {   /* the white triangle */
+.play-icon::after {
   content: "";
   position: absolute;
   top: 50%;
@@ -213,7 +212,6 @@ h2 {
   border-color: transparent transparent transparent #fff;
 }
 
-/* Lightbox */
 #lightbox {
   border: none;
   padding: 0;
@@ -274,6 +272,47 @@ h2 {
 #lightbox.video #lightbox-img {
   display: none;
 }
+
+.devlog-day {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 2rem 2rem;
+}
+
+.devlog-entry {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin-top: 1rem;
+}
+
+.devlog-title {
+  margin: 0.5rem 0 0.25rem;
+}
+
+.devlog-entry ul {
+  margin: 0.5rem 0;
+  padding-left: 1.2rem;
+  color: var(--muted);
+}
+
+.devlog-entry .gallery {
+  padding: 0;
+  margin-top: 0.75rem;
+}
+
+.devlog-project {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--muted);
+  color: #111;
+}
+
+.project-paradise-seekers { background: #4caf50; }
+.project-cogito           { background: #7e57c2; color: #fff; }
 
 /*mobile view */
 @media (max-width: 600px) {

@@ -1,7 +1,3 @@
-{% comment %}
-  One video thumbnail for the gallery strip. Clicking it plays the video in the lightbox.
-  Usage: {% include gallery-video.html url=... title=... %}
-{% endcomment %}
 {% if include.url contains "youtu.be/" %}
   {% assign vid = include.url | split: "youtu.be/" | last | split: "?" | first %}
 {% else %}

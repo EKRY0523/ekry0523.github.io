@@ -1,0 +1,21 @@
+<article class="devlog-entry">
+  {% if e.project %}
+    <span class="devlog-project project-{{ e.project | slugify }}">{{ e.project }}</span>
+  {% endif %}
+
+  <h3 class="devlog-title">{{ e.title }}</h3>
+
+  {% if e.desc %}
+    <p>{{ e.desc }}</p>
+  {% endif %}
+
+  {% if e.points %}
+    <ul>
+      {% for point in e.points %}
+        <li>{{ point }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  {% include gallery.html item=e %}
+</article>
