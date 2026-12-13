@@ -26,21 +26,7 @@
     <section class="projects">
     {% assign list = site.data.projects | where: "section", "personal" %}
     {% for p in list %}
-        <div class="card">
-        {% if p.images %}
-            <img class="thumb" src="/Images/{{ p.folder }}/{{ p.images[0] }}" alt="{{ p.title }}">
-        {% endif %}
-        <h3 class="card-title">{{ p.title }}</h3>
-        <p class="card-meta">{{ p.period }} · {{ p.engine }} · {{ p.role }}</p>
-        <p class="card-desc">{{ p.desc }}</p>
-        {% if p.images.size > 1 %}
-            <div class="gallery">
-            {% for img in p.images offset: 1 %}
-                <img src="/Images/{{ p.folder }}/{{ img }}" alt="{{ p.title }}">
-            {% endfor %}
-            </div>
-        {% endif %}
-        </div>
+        {% include project-card.html %}
     {% endfor %}
     </section>
 
@@ -48,21 +34,7 @@
     <section class="projects">
     {% assign list = site.data.projects | where: "section", "fyp" %}
     {% for p in list %}
-        <div class="card">
-        {% if p.images %}
-            <img class="thumb" src="/Images/{{ p.folder }}/{{ p.images[0] }}" alt="{{ p.title }}">
-        {% endif %}
-        <h3 class="card-title">{{ p.title }}</h3>
-        <p class="card-meta">{{ p.period }} · {{ p.engine }} · {{ p.role }}</p>
-        <p class="card-desc">{{ p.desc }}</p>
-        {% if p.images.size > 1 %}
-            <div class="gallery">
-            {% for img in p.images offset: 1 %}
-                <img src="/Images/{{ p.folder }}/{{ img }}" alt="{{ p.title }}">
-            {% endfor %}
-            </div>
-        {% endif %}
-        </div>
+        {% include project-card.html %}
     {% endfor %}
     </section>
 
@@ -70,23 +42,54 @@
     <section class="projects">
     {% assign list = site.data.projects | where: "section", "Uni" %}
     {% for p in list %}
-        <div class="card">
-        {% if p.images %}
-            <img class="thumb" src="/Images/{{ p.folder }}/{{ p.images[0] }}" alt="{{ p.title }}">
-        {% endif %}
-        <h3 class="card-title">{{ p.title }}</h3>
-        <p class="card-meta">{{ p.period }} · {{ p.engine }} · {{ p.role }}</p>
-        <p class="card-desc">{{ p.desc }}</p>
-        {% if p.images.size > 1 %}
-            <div class="gallery">
-            {% for img in p.images offset: 1 %}
-                <img src="/Images/{{ p.folder }}/{{ img }}" alt="{{ p.title }}">
-            {% endfor %}
-            </div>
-        {% endif %}
-        </div>
+        {% include project-card.html %}
     {% endfor %}
     </section>
 </div>
+
+
+<dialog id="lightbox">
+  <button class="lb-btn lb-close" aria-label="Close">&times;</button>
+  <button class="lb-btn lb-prev" aria-label="Previous image">&#8249;</button>
+  <img id="lightbox-img" alt="">
+  <button class="lb-btn lb-next" aria-label="Next image">&#8250;</button>
+</dialog>
+
+<script>
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  let images = [];  
+  let index = 0;
+
+  function show(i) {
+    index = (i + images.length) % images.length;   
+    lbImg.src = images[index].href;
+    lbImg.alt = images[index].querySelector('img').alt;
+    lightbox.classList.toggle('single', images.length < 2);
+  }
+
+  document.querySelectorAll('.lightbox-trigger').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();  
+      images = [...link.closest('.card').querySelectorAll('.lightbox-trigger')];
+      show(images.indexOf(link));
+      lightbox.showModal();
+    });
+  });
+
+  lightbox.querySelector('.lb-close').onclick = () => lightbox.close();
+  lightbox.querySelector('.lb-prev').onclick = () => show(index - 1);
+  lightbox.querySelector('.lb-next').onclick = () => show(index + 1);
+
+
+  lightbox.addEventListener('click', e => { if (e.target === lightbox) lightbox.close(); });
+
+
+  document.addEventListener('keydown', e => {
+    if (!lightbox.open) return;
+    if (e.key === 'ArrowLeft') show(index - 1);
+    if (e.key === 'ArrowRight') show(index + 1);
+  });
+</script>
 </body>
 </html>

@@ -1,0 +1,33 @@
+<div class="card">
+  {% if p.images %}
+    <a class="lightbox-trigger" href="/Images/{{ p.folder }}/{{ p.images[0] }}">
+      <img class="thumb" src="/Images/{{ p.folder }}/{{ p.images[0] }}" alt="{{ p.title }}">
+    </a>
+  {% endif %}
+
+  <h3 class="card-title">{{ p.title }}</h3>
+  <p class="card-meta">{{ p.period }} · {{ p.engine }} · {{ p.role }}</p>
+  <p class="card-desc">{{ p.desc }}</p>
+
+  {% if p.points %}
+    <ul>
+      {% for point in p.points %}
+        <li>{{ point }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  {% if p.images.size > 1 %}
+    <div class="gallery">
+      {% for img in p.images offset: 1 %}
+        <a class="lightbox-trigger" href="/Images/{{ p.folder }}/{{ img }}">
+          <img src="/Images/{{ p.folder }}/{{ img }}" alt="{{ p.title }} screenshot" loading="lazy">
+        </a>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  {% if p.youtube %}
+    <a class="yt-link" href="{{ p.youtube }}" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+  {% endif %}
+</div>
