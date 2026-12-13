@@ -24,6 +24,8 @@
   role: Leader
   folder: Nut
   images: [1.jpg]
+  videos:
+    - url: https://www.youtube.com/watch?v=UB8k3YObCwM
   points:
     - Did the Skeleton AI and Peanut Monster AI
     - Responsible for player controls and animation implementation
@@ -37,6 +39,8 @@
   role: Sole programmer
   folder: CulinaryPact
   images: [1.jpg, 2.jpg]
+  videos:
+    - url: https://www.youtube.com/watch?v=aZMr27-JH9k
   points:
     - Did most if not all of the programming
     - UI layout
@@ -49,6 +53,8 @@
   role: Leader
   folder: BoatoTensei
   images: [1.jpg]
+  videos:
+    - url: https://www.youtube.com/watch?v=AdThpzRC8EE
   points:
     - Made completely in C++
     - Created the movement, collision, HP system and implemented audio
@@ -61,6 +67,8 @@
   role: Leader
   folder: JohnDaFish
   images: [1.jpg]
+  videos:
+    - url: https://www.youtube.com/watch?v=CHo8sAZy5YM
   points:
     - Created auto spawning obstacles
     - Implemented parallax background and accelerometer control
@@ -72,6 +80,8 @@
   role: Leader
   folder: StretchFighter
   images: [1.jpg]
+  videos:
+    - url: https://www.youtube.com/watch?v=Zf2wKV9ztos
   points:
     - Created all parts of the main menu, including level selection
     - Created save points, player controls and falling platform scripts
@@ -86,8 +96,7 @@
   role: Artist
   folder: ArtAssignments
   images: [1.jpg, 2.jpg, 3.png, 4.jpg]
-  desc: Book cover, poster, character turnaround and a sword render.
-
+  
 - title: Paradise Seekers
   section: personal
   period: In progress
