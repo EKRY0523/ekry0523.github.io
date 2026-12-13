@@ -1,0 +1,13 @@
+{% comment %}
+  One video thumbnail for the gallery strip. Clicking it plays the video in the lightbox.
+  Usage: {% include gallery-video.html url=... title=... %}
+{% endcomment %}
+{% if include.url contains "youtu.be/" %}
+  {% assign vid = include.url | split: "youtu.be/" | last | split: "?" | first %}
+{% else %}
+  {% assign vid = include.url | split: "v=" | last | split: "&" | first %}
+{% endif %}
+<a class="lightbox-trigger video-thumb" href="{{ include.url }}" data-video="{{ vid }}"{% if include.title %} title="{{ include.title }}"{% endif %}>
+  <img src="https://i.ytimg.com/vi/{{ vid }}/hqdefault.jpg" alt="{{ include.title | default: 'Video' }}" loading="lazy">
+  <span class="play-icon"></span>
+</a>

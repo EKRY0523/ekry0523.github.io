@@ -56,15 +56,19 @@
 
   function show(i) {
     index = (i + images.length) % images.length;   
-    lbImg.src = images[index].href;
-    lbImg.alt = images[index].querySelector('img').alt;
-    lightbox.classList.toggle('single', images.length < 2);
-  }
+    const item = images[index];
+    const videoId = item.dataset.video;
 
-  function youtubeId(url) {
-    const u = new URL(url);
-    if (u.hostname === 'youtu.be') return u.pathname.slice(1);
-    return u.searchParams.get('v');
+    if (videoId) {
+      lbVideo.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1`;
+      lbImg.removeAttribute('src');
+    } else {
+      lbVideo.src = '';
+      lbImg.src = item.href;
+      lbImg.alt = item.querySelector('img').alt;
+    }
+    lightbox.classList.toggle('video', !!videoId);
+    lightbox.classList.toggle('single', images.length < 2);
   }
 
   document.querySelectorAll('.lightbox-trigger').forEach(link => {
@@ -72,18 +76,6 @@
       e.preventDefault();  
       images = [...link.closest('.card').querySelectorAll('.lightbox-trigger')];
       show(images.indexOf(link));
-      lightbox.classList.remove('video');
-      lightbox.showModal();
-    });
-  });
-
-  document.querySelectorAll('.video-trigger').forEach(link => {
-    link.addEventListener('click', e => {
-      const id = youtubeId(link.href);
-      if (!id) return;
-      e.preventDefault();
-      lbVideo.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
-      lightbox.classList.add('video');
       lightbox.showModal();
     });
   });
@@ -99,7 +91,7 @@
 
 
   document.addEventListener('keydown', e => {
-    if (!lightbox.open || lightbox.classList.contains('video')) return;
+    if (!lightbox.open) return;
     if (e.key === 'ArrowLeft') show(index - 1);
     if (e.key === 'ArrowRight') show(index + 1);
   });

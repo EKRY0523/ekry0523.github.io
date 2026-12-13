@@ -17,23 +17,18 @@
     </ul>
   {% endif %}
 
-  {% if p.images.size > 1 %}
+  {% if p.images.size > 1 or p.videos or p.youtube %}
     <div class="gallery">
+      {% if p.youtube %}
+        {% include gallery-video.html url=p.youtube %}
+      {% endif %}
+      {% for v in p.videos %}
+        {% include gallery-video.html url=v.url title=v.title %}
+      {% endfor %}
       {% for img in p.images offset: 1 %}
         <a class="lightbox-trigger" href="/Images/{{ p.folder }}/{{ img }}">
           <img src="/Images/{{ p.folder }}/{{ img }}" alt="{{ p.title }} screenshot" loading="lazy">
         </a>
-      {% endfor %}
-    </div>
-  {% endif %}
-
-  {% if p.youtube or p.videos %}
-    <div class="yt-links">
-      {% if p.youtube %}
-        <a class="yt-link video-trigger" href="{{ p.youtube }}" target="_blank" rel="noopener">▶ Watch video</a>
-      {% endif %}
-      {% for v in p.videos %}
-        <a class="yt-link video-trigger" href="{{ v.url }}" target="_blank" rel="noopener">▶ {{ v.title | default: "Watch video" }}</a>
       {% endfor %}
     </div>
   {% endif %}
