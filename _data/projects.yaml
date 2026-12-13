@@ -1,5 +1,6 @@
+
 - title: Beyond Cataclysm's End
-  section: fyp
+  section: Uni
   period: Final Year Project
   engine: Unity
   role: Solo developer
@@ -14,3 +15,93 @@
   points:
     - Character models made in VRoid, weapon models in Blender
     - Some asset store assets used with minor changes
+
+
+- title: That Time I Reincarnated Into A World Where There Is A Legendary Nut And I Was Tasked To Find It
+  section: Uni
+  period: Year 3 Trimester 1
+  engine: Unity
+  role: Leader
+  folder: Nut
+  images: [1.jpg]
+  points:
+    - Did the Skeleton AI and Peanut Monster AI
+    - Responsible for player controls and animation implementation
+    - Modelled the Peanut Monster
+    - Created all of the VFX and most of the post processing
+
+- title: Culinary Pact
+  section: Uni
+  period: Year 2 Trimester 3
+  engine: Unity
+  role: Sole programmer
+  folder: CulinaryPact
+  images: [1.jpg, 2.jpg]
+  points:
+    - Did most if not all of the programming
+    - UI layout
+    - Fixed errors related to model import
+
+- title: Boato Tensei
+  section: Uni
+  period: Year 2 Trimester 2
+  engine: C++ (Graphics)
+  role: Leader
+  folder: BoatoTensei
+  images: [1.jpg]
+  points:
+    - Made completely in C++
+    - Created the movement, collision, HP system and implemented audio
+    - Created obstacles (graphics)
+
+- title: John Da Fish
+  section: Uni
+  period: Year 2 Trimester 1
+  engine: Unity
+  role: Leader
+  folder: JohnDaFish
+  images: [1.jpg]
+  points:
+    - Created auto spawning obstacles
+    - Implemented parallax background and accelerometer control
+
+- title: Stretch Fighter
+  section: Uni
+  period: Year 1 Trimester 2
+  engine: Unity
+  role: Leader
+  folder: StretchFighter
+  images: [1.jpg]
+  points:
+    - Created all parts of the main menu, including level selection
+    - Created save points, player controls and falling platform scripts
+    - Designed the last level, boss transition and ending scene
+    - Edited sprites (tilemaps, save point, falling platforms)
+
+
+- title: Art Assignments
+  section: Uni
+  period: University
+  engine: Digital art
+  role: Artist
+  folder: ArtAssignments
+  images: [1.jpg, 2.jpg, 3.png, 4.jpg]
+  desc: Book cover, poster, character turnaround and a sword render.
+
+- title: Paradise Seekers
+  section: personal
+  period: In progress
+  engine: Unity, Vroid, Blender
+  role: Solo
+  folder: ParadiseSeekers
+  images: [1.jpg, 2.jpg, 3.jpg, 4.jpg]
+  desc: A story-focused ARPG focusing on the journey of a group of heroes.
+
+- title: Project Cogito
+  section: personal
+  period: In progress
+  engine: Unity
+  role: Sole Developer
+  desc: A Visual Novel game made with another artist friend.
+
+

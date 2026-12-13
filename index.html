@@ -17,30 +17,21 @@
     </header>
 
 <nav>
-  <a href="#personal" class=nav-link>Personal</a>
-  <a href="#fyp" class=nav-link>Final Year</a>
   <a href="#Uni" class=nav-link>University</a>
+  <a href="#personal" class=nav-link>Personal</a>
 </nav>
 <div class="container">
-    <h2 id="personal">Personal Projects</h2>
-    <section class="projects">
-    {% assign list = site.data.projects | where: "section", "personal" %}
-    {% for p in list %}
-        {% include project-card.html %}
-    {% endfor %}
-    </section>
-
-    <h2 id="fyp">Final Year Project</h2>
-    <section class="projects">
-    {% assign list = site.data.projects | where: "section", "fyp" %}
-    {% for p in list %}
-        {% include project-card.html %}
-    {% endfor %}
-    </section>
-
     <h2 id="Uni">University Projects</h2>
     <section class="projects">
     {% assign list = site.data.projects | where: "section", "Uni" %}
+    {% for p in list %}
+        {% include project-card.html %}
+    {% endfor %}
+    </section>
+
+    <h2 id="personal">Personal Projects</h2>
+    <section class="projects">
+    {% assign list = site.data.projects | where: "section", "personal" %}
     {% for p in list %}
         {% include project-card.html %}
     {% endfor %}
