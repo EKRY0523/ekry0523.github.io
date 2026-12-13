@@ -1,0 +1,55 @@
+- skill: Unity
+  strength: strong
+  category: technical
+
+- skill: C#
+  strength: strong
+  category: technical
+
+- skill: C++
+  strength: meh
+  category: technical
+
+- skill: Unreal blueprint
+  strength: strong
+  category: technical
+  
+- skill: HTML and CSS
+  strength: strong
+  category: technical
+
+- skill: JS
+  strength: meh
+  category: technical
+
+- skill: PHP
+  strength: meh
+  category: technical
+
+- skill: 3D Modelling
+  strength: meh
+  category: technical
+
+- skill: 2D Art
+  strength: weak
+  category: technical
+
+- skill: Design
+  strength: strong
+  category: soft
+
+- skill: Leadership
+  strength: strong
+  category: soft
+
+- skill: Teamwork
+  strength: strong
+  category: soft
+
+- skill: Adaptability
+  strength: strong
+  category: soft
+
+- skill: Self-Learning
+  strength: strong
+  category: soft

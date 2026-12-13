@@ -13,6 +13,34 @@
   --navselected: #ff5e00;
 }
 
+/*Skill set*/
+
+.skillset-container { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 0.5rem; 
+}
+.skillset { 
+  display: inline-block; 
+  padding: 0.25rem 0.75rem; 
+  border-radius: 999px; 
+}
+
+.skillset.strong {
+  background:#00ff2f;
+  color: #323232;
+}
+
+.skillset.meh {
+  background:#fff700;
+  color: #2b2b2b;
+}
+
+.skillset.weak {
+  background:#222222;
+  color: #ffffff;
+}
+
 /* Base */
 * {
   box-sizing: border-box;

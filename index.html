@@ -21,6 +21,27 @@
   <a href="#Uni" class=nav-link>University</a>
   <a href="/devlog" class=nav-link>Dev Log</a>
 </nav>
+
+<section class = "self-intro">
+    <a href="https://drive.google.com/drive/folders/1UlXJ-h_Kp7FiO6d3aBbUKRX-nI_oaTWm?usp=drive_link"  class=nav-link>Resume</a>
+    <a href="https://github.com/EKRY0523" class=nav-link>Github</a>
+    <div class = "summary">
+        <p> A developer that is passionate about games and software,
+            wanting to spread his creations around the world and bring
+            happiness to people using them, greetings, I'm Shen.
+        </p>
+    </div>
+    {% assign groups = site.data.skillset | group_by: "category" %}
+    {% for g in groups %}
+    <h3>{{ g.name }}</h3>
+    <div class="skillset-container">
+        {% for s in g.items %}
+        <span class="skillset {{ s.strength }}">{{ s.skill }}</span>
+        {% endfor %}
+    </div>
+    {% endfor %}
+</section>
+
 <div class="container">
 
     <h2 id="personal">Personal Projects</h2>
