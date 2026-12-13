@@ -281,47 +281,64 @@ h2 {
 }
 
 .devlog-day {
-  --dot-y: 3.125rem;
-  display: flow-root;
   position: relative;
   max-width: 900px;
   margin: 0 auto;
-  padding: 0 2rem 2rem 3rem;
+  padding: 2rem 2rem 0;
 }
 
 .devlog-day::before {
   content: "";
   position: absolute;
-  left: 0.9rem;
-  top: var(--dot-y);
-  bottom: calc(-1 * var(--dot-y));
+  left: calc(2rem + 1.75rem - 2px);
+  top: 0;
+  bottom: 0;
   width: 4px;
   background: var(--muted);
-  border-radius: 2px;
 }
 
-.devlog-day:last-child::before {
+.devlog-day:first-child::before {
   display: none;
 }
 
-.devlog-day::after {
+.devlog-day-box {
+  position: relative;
+  background: #121216;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.devlog-date {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: none;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-size: 1.3rem;
+  background: #0b0b0e;
+  border-radius: 0;
+}
+
+.devlog-date::before {
   content: "";
-  position: absolute;
-  left: 0.25rem;
-  top: var(--dot-y);
-  transform: translateY(-50%);
+  flex: 0 0 auto;
   width: 1.5rem;
   height: 1.5rem;
   border-radius: 50%;
-  background: var(--mainbox);
-  border: 4px solid var(--muted);
+  border: 4px solid var(--accent);
   box-sizing: border-box;
 }
 
-.devlog-day:first-child::after {
+.devlog-day:first-child .devlog-date::before {
   background: var(--accent);
-  border-color: var(--accent);
   box-shadow: 0 0 0 5px rgba(255, 94, 0, 0.3);
+}
+
+.devlog-day-entries {
+  padding: 0 1.25rem 1.25rem;
 }
 
 .devlog-entry {

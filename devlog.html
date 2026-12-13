@@ -27,10 +27,14 @@
   <div class="devlog-timeline">
   {% for day in days %}
     <section class="devlog-day">
-      <h2>{{ day.name | date: "%-d %B %Y" }}</h2>
-      {% for e in day.items %}
-        {% include dev-log-entry.html %}
-      {% endfor %}
+      <div class="devlog-day-box">
+        <h2 class="devlog-date">{{ day.name | date: "%-d %B %Y" }}</h2>
+        <div class="devlog-day-entries">
+          {% for e in day.items %}
+            {% include dev-log-entry.html %}
+          {% endfor %}
+        </div>
+      </div>
     </section>
   {% endfor %}
   </div>
