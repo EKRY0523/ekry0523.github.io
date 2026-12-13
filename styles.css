@@ -37,8 +37,16 @@
 }
 
 .skillset.weak {
-  background:#222222;
+  background:#5f5f5f;
   color: #ffffff;
+}
+
+.self-intro {
+  max-width: 95%;
+  margin: 0 auto 1rem;
+  padding: 1.5rem 2rem;
+  background: var(--mainbox);
+  border-radius: var(--radius);
 }
 
 /* Base */
