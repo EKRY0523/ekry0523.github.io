@@ -172,7 +172,7 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: -2;
-  background: linear-gradient(160deg, #ff6f00, #a83800);
+  background: linear-gradient(160deg, #ff7300, #ff5900);
 }
 
 .bg-pattern {
@@ -181,6 +181,24 @@ body::before {
   z-index: -1;
   pointer-events: none;
   color: rgba(0, 0, 0, 0.15);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: #000;
+  opacity: 0;
+  pointer-events: none;
+  animation: darken-on-scroll linear both;
+  animation-timeline: scroll(root);
+}
+
+@keyframes darken-on-scroll {
+  to {
+    opacity: 0.6;
+  }
 }
 .container {
   border-radius: var(--radius);
