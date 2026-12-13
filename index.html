@@ -52,12 +52,14 @@
   <button class="lb-btn lb-close" aria-label="Close">&times;</button>
   <button class="lb-btn lb-prev" aria-label="Previous image">&#8249;</button>
   <img id="lightbox-img" alt="">
+  <iframe id="lightbox-video" title="YouTube video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
   <button class="lb-btn lb-next" aria-label="Next image">&#8250;</button>
 </dialog>
 
 <script>
   const lightbox = document.getElementById('lightbox');
   const lbImg = document.getElementById('lightbox-img');
+  const lbVideo = document.getElementById('lightbox-video');
   let images = [];  
   let index = 0;
 
@@ -68,14 +70,34 @@
     lightbox.classList.toggle('single', images.length < 2);
   }
 
+  function youtubeId(url) {
+    const u = new URL(url);
+    if (u.hostname === 'youtu.be') return u.pathname.slice(1);
+    return u.searchParams.get('v');
+  }
+
   document.querySelectorAll('.lightbox-trigger').forEach(link => {
     link.addEventListener('click', e => {
       e.preventDefault();  
       images = [...link.closest('.card').querySelectorAll('.lightbox-trigger')];
       show(images.indexOf(link));
+      lightbox.classList.remove('video');
       lightbox.showModal();
     });
   });
+
+  document.querySelectorAll('.video-trigger').forEach(link => {
+    link.addEventListener('click', e => {
+      const id = youtubeId(link.href);
+      if (!id) return;
+      e.preventDefault();
+      lbVideo.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
+      lightbox.classList.add('video');
+      lightbox.showModal();
+    });
+  });
+
+  lightbox.addEventListener('close', () => { lbVideo.src = ''; });
 
   lightbox.querySelector('.lb-close').onclick = () => lightbox.close();
   lightbox.querySelector('.lb-prev').onclick = () => show(index - 1);
@@ -86,7 +108,7 @@
 
 
   document.addEventListener('keydown', e => {
-    if (!lightbox.open) return;
+    if (!lightbox.open || lightbox.classList.contains('video')) return;
     if (e.key === 'ArrowLeft') show(index - 1);
     if (e.key === 'ArrowRight') show(index + 1);
   });
