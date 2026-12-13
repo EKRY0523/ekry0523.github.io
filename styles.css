@@ -179,10 +179,16 @@ h2 {
   opacity: 0.8;
 }
 
-/* YouTube link */
+/* YouTube links */
+.yt-links {
+  display: flex;
+  flex-wrap: wrap;   /* buttons drop to a new line if they don't fit */
+  gap: 0.5rem;
+  margin: 0 1rem 1rem;
+}
+
 .yt-link {
   display: inline-block;
-  margin: 0 1rem 1rem;
   padding: 0.4rem 0.9rem;
   border-radius: var(--radius);
   background: #ff0000;

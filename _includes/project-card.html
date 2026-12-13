@@ -27,7 +27,14 @@
     </div>
   {% endif %}
 
-  {% if p.youtube %}
-    <a class="yt-link" href="{{ p.youtube }}" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+  {% if p.youtube or p.videos %}
+    <div class="yt-links">
+      {% if p.youtube %}
+        <a class="yt-link" href="{{ p.youtube }}" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+      {% endif %}
+      {% for v in p.videos %}
+        <a class="yt-link" href="{{ v.url }}" target="_blank" rel="noopener">▶ {{ v.title | default: "Watch on YouTube" }}</a>
+      {% endfor %}
+    </div>
   {% endif %}
 </div>

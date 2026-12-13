@@ -5,6 +5,11 @@
   role: Solo developer
   folder: BCE
   images: [1.jpg, 2.jpg]
+  videos:
+    - title: Gameplay
+      url: https://www.youtube.com/watch?v=7NDSA_Icbyg
+    - title: Trailer
+      url: https://www.youtube.com/watch?v=mzrsCsF8VOI
   desc: Solo project built in Unity over 21 weeks.
   points:
     - Character models made in VRoid, weapon models in Blender
