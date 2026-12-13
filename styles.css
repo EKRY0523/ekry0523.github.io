@@ -266,6 +266,12 @@ nav {
   color: var(--text);
 }
 
+@media (hover: none) {
+  .nav-link:not(.active):hover {
+    background: none;
+  }
+}
+
 .nav-link.active {
   background: var(--navselected);
   color: var(--text);
