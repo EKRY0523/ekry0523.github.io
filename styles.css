@@ -166,6 +166,22 @@ body {
   color: var(--text);
   line-height: 1.5;
 }
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(160deg, #ff6f00, #a83800);
+}
+
+.bg-pattern {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  color: rgba(0, 0, 0, 0.15);
+}
 .container {
   border-radius: var(--radius);
   background: var(--mainbox);
