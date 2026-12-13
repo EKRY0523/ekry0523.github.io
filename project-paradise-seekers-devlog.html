@@ -1,0 +1,45 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shen Portfolio REDONE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+
+
+<body>
+    <header>
+        <h1>Shen's Portfolio</h1>
+    </header>
+
+<nav>
+  <a href="/#personal" class=nav-link>Personal</a>
+  <a href="/#Uni" class=nav-link>University</a>
+</nav>
+<div class="container">
+
+    <h2 id="personal">Personal Projects</h2>
+    <section class="projects">
+    {% assign list = site.data.projects | where: "section", "personal" %}
+    {% for p in list %}
+        {% include project-card.html %}
+    {% endfor %}
+    </section>
+    
+    <h2 id="Uni">University Projects</h2>
+    <section class="projects">
+    {% assign list = site.data.projects | where: "section", "Uni" %}
+    {% for p in list %}
+        {% include project-card.html %}
+    {% endfor %}
+    </section>
+
+    
+</div>
+
+</body>
+</html>
