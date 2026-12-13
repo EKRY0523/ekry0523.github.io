@@ -104,7 +104,7 @@
   role: Solo
   folder: ParadiseSeekers
   images: [1.jpg, 2.jpg, 3.jpg, 4.jpg]
-  desc: A passion project of mine, astory-focused ARPG focusing on the journey of 7 heroes.
+  desc: A passion project of mine, a story-focused ARPG focusing on the journey of 7 heroes.
   points:
     - Worldbuilding and lore done by self
     - Characters were designed by me and made in VRoid studio, with some minor edits in Blender
@@ -117,5 +117,11 @@
   engine: Unity
   role: Sole Developer
   desc: A Visual Novel game made with another artist friend.
+  points:
+    - Created the VN framework and story flow.
+    - Implemented graph view as a tool for dialogue set up and story flow using Unity's graph toolkit.
+    - Used Scriptableobjects to make the dialogue system data-driven, allowing for easy addition of new dialogue without new code.
+
+
 
 

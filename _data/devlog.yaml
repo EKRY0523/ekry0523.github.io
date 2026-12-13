@@ -1,0 +1,44 @@
+- date: 2026-12-12
+  project: Paradise Seekers
+  title: First devlog entry for Paradise Seekers
+  desc: 
+    Finally, I am now able to commit to my passion project, it has been quite a long time coming.
+    I wanted to see this come to life but since I am too much of a perfectionist, I kept remaking the same system
+    over and over again.. At least I think I am satisfied with the core ability system now.
+    though this is the first entry, I have been working on this for quite a while before this. Though its mostly inspired by
+    GAS system from Unreal Engine, but I made this my OWN GAS with my flavouring hahah.
+  points:
+    - Created a KINDA flexible ability system that handles almost every abilities imaginable up to the point I can think of such as
+      xingqiu's ult from Genshin Impact, Acheron's ult stack building from HSR, Thanatos' boss domain that pushes
+      your hp below the negatives, Killjoy's turret from Valorant
+      and perhaps even STORY affecting abilities that I won't spoil.
+    - text: Created a skill set which holds
+      sub: 
+        - Abilities along with their trigger conditions which are also scriptable objects
+    - text: Abilities are also data driven which holds
+      sub:
+        - Effects
+        - Stat keys and how much they affect the skill
+        - necessary stuff like cooldowns
+        - Behavior slots which drives how the ability behaves.
+    - text: Created effect which holds
+      sub:
+        - duration type to handle passives, DoT and temporary buffs or debuffs, it also handles heal and damaging.
+    - text: Created a stat system which holds
+      sub:
+        - Stat keys via Scriptable objects, which different entities could have different type and specialized stats
+          such as Acheron from HSR needing Slashed Dream instead of Energy.
+    - honestly there is way too much to list..
+
+- date: 2026-12-12
+  project: Project Cogito
+  title: First devlog entry for Project Cogito
+  desc: 
+    A new project I am working on with another artist friend, we are making a visual novel game together based on his story
+    so I probably won't talk much about the story itself, but I will talk about the systems I made. This one started two days before this entry tbh.
+  points:
+    - Created a base VN framework
+    - Data container for characters to contain their sprites, expressions and so on
+    - Created a graph view tool to handle easier development
+    - Wasn't sure if we were gonna do branching but I implemented branching anyways just incase
+    

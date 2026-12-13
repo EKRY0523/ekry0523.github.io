@@ -311,8 +311,8 @@ h2 {
   color: #111;
 }
 
-.project-paradise-seekers { background: #4caf50; }
-.project-cogito           { background: #7e57c2; color: #fff; }
+.paradise-seekers { background: #ff7b00; color:#111; }
+.project-cogito   { background: #ff0000; color: #fff; }
 
 /*mobile view */
 @media (max-width: 600px) {
