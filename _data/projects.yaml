@@ -142,6 +142,20 @@
   points:
     - Creating it to refresh self on PHP and as to learn some Laravel framework skills, as well as database management and typescript.
 
+- title: 123 Number Squad! Play N Learn
+  section: work
+  period: Completed
+  engine: Unity
+  role: Game Programmer
+  folder: NSPL
+  images: [1.jpg, 2.jpg, 3.jpg, 4.jpg]
+  desc: A project I took part in during my time at Omens, the goal is to let kids study about numbers and patterns while having fun
+  points:
+    - Created the minigame foundations for both 2D and 3D using abstract classes
+    - Redid the controller for the games so that it is more adaptable
+    - Created the tracing system
+    - Did the light baking for some of the playrooms
+    - Handled and created few domains minigames such as Counting, Number Recognition and Sorting
 
 
 

@@ -20,6 +20,7 @@
 <nav>
   <a href="#personal" class=nav-link>Personal</a>
   <a href="#Uni" class=nav-link>University</a>
+  <a href="#work" class=nav-link>Work</a>
   <a href="/devlog" class=nav-link>Dev Log</a>
 </nav>
 
@@ -75,6 +76,14 @@
     <h2 id="Uni">University Projects</h2>
     <section class="projects">
     {% assign list = site.data.projects | where: "section", "Uni" %}
+    {% for p in list %}
+        {% include project-card.html %}
+    {% endfor %}
+    </section>
+
+    <h2 id="work">Work</h2>
+    <section class="projects">
+    {% assign list = site.data.projects | where: "section", "work" %}
     {% for p in list %}
         {% include project-card.html %}
     {% endfor %}
