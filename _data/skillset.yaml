@@ -26,12 +26,20 @@
   strength: meh
   category: technical
 
+- skill: SQL
+  strength: strong
+  category: technical
+
 - skill: 3D Modelling
   strength: meh
   category: technical
 
 - skill: 2D Art
   strength: weak
+  category: technical
+
+- skill: Technical Design
+  strength: strong
   category: technical
 
 - skill: Design
